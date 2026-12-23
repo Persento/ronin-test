@@ -1,0 +1,9 @@
+# Jalan Ronin V5.1
+
+- Memisahkan model dan delapan klip dari `AnimationLab/V5/V5.1/Jalan-Ronin-V5.1.glb` ke `assets/characters/ronin-v5.1.glb` dan `assets/animations/ronin-v5.1.glb`. Geometri karakter sama dengan V5. File Blender dan rig sumber tetap utuh. `assets/library.js` memuat klip dengan awalan V5 demi kompatibilitas. `assets/pack.js` menyediakan salinan offline.
+- Perjalanan 8,8 detik memakai Idle, Walk, WalkToRun, Run, RunToIdle dan Unsheathe. AnimationMixer menyambung klip pada fase langkah yang sama. Perpindahan maju dari dua klip transisi dikurangi dari pinggul saat dimuat karena dunia sudah bergerak.
+- Unsheathe berdurasi 2,24 detik dan Sheathe 2,96 detik di game. Waktu marker mengikuti waktu klip. Kepemilikan katana berubah di blade_clear dan blade_seated. Chudan menjaga posisi tangan saat diam dan menggunakan trek kaki lama saat berjalan dalam pertempuran. Serangan, parry, dodge dan finisher lama tetap digunakan.
+- Sheathe menunggu kelompok musuh terakhir dan proyektil aktif selesai. Perjalanan berikutnya dimulai dengan Idle tersarung. Ancaman atau aksi tempur yang menyela proses menyarung membalik pemutaran agar senjata kembali ke tangan.
+- Lock-on memisahkan putaran tubuh dari gerakan. Sumbu lateral kamera dikunci selama input berlangsung. Ganti target melalui D-pad, E atau gestur horizontal.
+- Navigasi Xbox menggunakan baris sesuai tata letak aktual. Fokus dipulihkan sesudah menu dirender ulang. Navigasi memakai ambang analog, jeda awal 365 ms dan pengulangan 130 ms. Pilihan grafis dapat dibatalkan sebelum disimpan.
+- Nama kerja, kunci penyimpanan, inventaris, kosmetik, lokasi, preset, lingkungan dan aset versi sebelumnya dipertahankan. Backup pra-integrasi ada di `checks/v51/backup` pada workspace pengembangan dan tidak dibutuhkan saat memainkan ZIP.
